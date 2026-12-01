@@ -1,0 +1,8 @@
+extends Area2D
+
+@onready var game_manager: Node = %"game manager"
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
+
+func _on_body_entered(body: Node2D):
+	game_manager.addScore();
+	animation_player.play("pickUpCoin");
